@@ -1,4 +1,5 @@
 <a id="top"></a>
-![logo](http://TIOF.Click/DCDRWikiHeader)
+![logo](http://TIOF.Click/TIOFWikiHeader)
 
-# [FIND ALL THE INFORMATION ABOUT THE DCDR INITIATIVE IN ITS DOCUMENTATION SITE](https://TIOF.Click/DCDRDocs)
+# Documentation
+Find all the documentation about the DCDR Framework initiative in its [documentation site.](https://TIOF.Click/DCDRDocs)
